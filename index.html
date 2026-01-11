@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IRCTC - Official Indian Railway Ticket Booking</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="top-left">
+                <span class="date-time" id="dateTime">28-Dec-2025 [15:04:41]</span>
+                <button class="font-size-btn">A-</button>
+                <button class="font-size-btn">A</button>
+                <button class="font-size-btn">A+</button>
+                <button class="language-btn">हिंदी</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="main-header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo-left">
+                    <img src="indianrailway.png" alt="Indian Railways" class="logo">
+                </div>
+                <nav class="main-nav">
+                    <a href="#" class="nav-link">LOGIN</a>
+                    <a href="#" class="nav-link">REGISTER</a>
+                    <a href="#" class="nav-link">AGENT LOGIN</a>
+                    <a href="#" class="nav-link">CONTACT US</a>
+                    <a href="#" class="nav-link">HELP & SUPPORT</a>
+                    <a href="#" class="nav-link daily-deals">DAILY DEALS</a>
+                    <a href="#" class="nav-link">ALERTS</a>
+                </nav>
+                <div class="logo-right">
+                    <img src="irctclogo.png" alt="IRCTC" class="logo">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Secondary Navigation -->
+    <nav class="secondary-nav">
+        <div class="container">
+            <div class="nav-items">
+                <a href="#" class="nav-item"><i class="fas fa-home"></i></a>
+                <a href="#" class="nav-item active">IRCTC EXCLUSIVE</a>
+                <a href="#" class="nav-item trains-link">TRAINS</a>
+                <a href="#" class="nav-item">IRCTC eWallet</a>
+                <a href="#" class="nav-item">BUSES</a>
+                <a href="#" class="nav-item">FLIGHTS</a>
+                <a href="#" class="nav-item">HOTELS</a>
+                <a href="#" class="nav-item">HOLIDAYS</a>
+                <a href="#" class="nav-item">MEALS</a>
+                <a href="#" class="nav-item">PROMOTIONS</a>
+                <a href="#" class="nav-item">MORE</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Status Bar -->
+    <div class="status-bar">
+        <div class="container">
+            <button class="status-btn">
+                <i class="fas fa-file-alt"></i> PNR STATUS
+            </button>
+            <button class="status-btn">
+                <i class="fas fa-chart-bar"></i> CHARTS / VACANCY
+            </button>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="hero-section">
+            <div class="train-image">
+                <img src="https://www.irctc.co.in/nget/assets/images/Vande-Bharat-Train.png" alt="Indian Railways Train">
+                <div class="hero-text">
+                    <h1>INDIAN RAILWAYS</h1>
+                    <p>Safety | Security | Punctuality</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Booking Form -->
+        <div class="booking-section">
+            <div class="container">
+                <h2 class="booking-title">BOOK TICKET</h2>
+                <form class="booking-form" id="bookingForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="from">
+                                <i class="fas fa-map-marker-alt"></i> From
+                            </label>
+                            <input type="text" id="from" placeholder="Enter Source Station" required>
+                        </div>
+                        <button type="button" class="swap-btn" id="swapBtn">
+                            <i class="fas fa-exchange-alt"></i>
+                        </button>
+                        <div class="form-group">
+                            <label for="to">
+                                <i class="fas fa-map-marker-alt"></i> To
+                            </label>
+                            <input type="text" id="to" placeholder="Enter Destination Station" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="date">
+                                <i class="fas fa-calendar-alt"></i> DD/MM/YYYY <span class="required">*</span>
+                            </label>
+                            <input type="date" id="date" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="class">
+                                <i class="fas fa-chair"></i> All Classes
+                            </label>
+                            <select id="class">
+                                <option value="all">All Classes</option>
+                                <option value="1A">AC First Class (1A)</option>
+                                <option value="2A">AC 2 Tier (2A)</option>
+                                <option value="3A">AC 3 Tier (3A)</option>
+                                <option value="SL">Sleeper (SL)</option>
+                                <option value="2S">Second Sitting (2S)</option>
+                                <option value="CC">AC Chair car (CC)</option>
+                                <option value="EC">Exec. Chair Car (EC)</option>
+                                <option value="3E">AC 3 Economy (3E)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group full-width">
+                            <label for="quota">GENERAL</label>
+                            <select id="quota">
+                                <option value="GENERAL">GENERAL</option>
+                                <option value="LADIES">LADIES</option>
+                                <option value="LOWER BERTH">LOWER BERTH</option>
+                                <option value="PHYSICALLY HANDICAPPED">PHYSICALLY HANDICAPPED</option>
+                                <option value="DUTY PASS">DUTY PASS</option>
+                                <option value="TATKAL">TATKAL</option>
+                                <option value="PREMIUM TATKAL">PREMIUM TATKAL</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-options">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="disability">
+                            <span>Person With Disability Concession</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="flexibleDate">
+                            <span>Flexible With Date</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="availableBerth">
+                            <span>Train with Available Berth</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="railwayPass">
+                            <span>Railway Pass Concession</span>
+                        </label>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="submit" class="search-btn">Search</button>
+                        <button type="button" class="askdisha-btn">Easy Booking on AskDISHA</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <!-- Info Banner -->
+        <div class="info-banner">
+            <div class="container">
+                <p>Customers can use enhanced interface for their IRCTC related queries!!</p>
+            </div>
+        </div>
+
+        <!-- Services Section -->
+        <div class="services-section">
+            <div class="container">
+                <h2 class="services-title">Have you not found the right one?<br>Find a service suitable for you here.</h2>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-plane"></i>
+                        </div>
+                        <h3>FLIGHTS</h3>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-hotel"></i>
+                        </div>
+                        <h3>HOTELS</h3>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <h3>RAIL DRISHTI</h3>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-utensils"></i>
+                        </div>
+                        <h3>E-CATERING</h3>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-bus"></i>
+                        </div>
+                        <h3>BUS</h3>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-umbrella-beach"></i>
+                        </div>
+                        <h3>HOLIDAY PACKAGES</h3>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-train"></i>
+                        </div>
+                        <h3>TOURIST TRAIN</h3>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-mountain"></i>
+                        </div>
+                        <h3>HILL RAILWAYS</h3>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-subway"></i>
+                        </div>
+                        <h3>CHARTER TRAIN</h3>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-images"></i>
+                        </div>
+                        <h3>GALLERY</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Warning Banner -->
+        <div class="warning-banner">
+            <div class="container">
+                <div class="warning-content">
+                    <img src="irctclogo.png" alt="IRCTC" class="warning-logo">
+                    <div class="warning-text">
+                        <h3>BEWARE OF FRAUDSTERS!</h3>
+                        <p>IRCTC does not share any unsolicited links, APKs, SMS, or WhatsApp messages for installing the IRCTC Rail Connect™ or any App. Always download the official app only from Google Play Store or Apple App Store.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2025 IRCTC. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Chat Assistant -->
+    <div class="chat-assistant" id="chatAssistant">
+        <img src="https://www.irctc.co.in/nget/assets/images/disha_logo.png" alt="DISHA Assistant">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
